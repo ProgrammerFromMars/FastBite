@@ -1,0 +1,68 @@
+{
+  "orders": "Orders",
+  "stats": "Statistics",
+  "liveHack": "LiveHack Menu",
+  "logout": "Logout",
+  "assignEmployee": "Assign Employee",
+  "chooseEmployee": "Choose an Employee",
+  "assign": "Assign",
+  "cancel": "Cancel",
+  "newOrders": "🆕 New",
+  "inProgress": "🚧 In Progress",
+  "done": "✅ Done",
+  "yourStats": "📊 Your Stats",
+  "status": "Status",
+  "orderCount": "Order Count",
+  "orderSum": "Order Total",
+  "tenPercent": "10% of Total",
+  "loading": "Loading data...",
+
+  "pizza": "Pizza",
+  "burger": "Burgers",
+  "salad": "Salads",
+  "drinks": "Drinks",
+  "desserts": "Desserts",
+  "pasta": "Pasta",
+
+  "pepperoni": "Pepperoni",
+  "pepperoni_desc": "Mozzarella cheese, pepperoni sausage, tomato sauce, oregano",
+
+  "margarita": "Margherita",
+  "margarita_desc": "Mozzarella cheese, tomatoes, basil, tomato sauce",
+
+  "italiano": "Italiano",
+  "italiano_desc": "Ham, mushrooms, cheese, Italian spices",
+
+  "cheeseburger": "Cheeseburger",
+  "cheeseburger_desc": "Bun, patty, cheese, tomato, sauce",
+
+  "doubleBurger": "Double Burger",
+  "doubleBurger_desc": "Bun, 2 patties, cheddar cheese, onion, BBQ sauce",
+
+  "caesar": "Caesar Salad",
+  "caesar_desc": "Chicken, romaine lettuce, croutons, Caesar dressing",
+
+  "greek": "Greek Salad",
+  "greek_desc": "Tomatoes, cucumbers, olives, feta cheese",
+
+  "bubbleTea": "Bubble Tea",
+  "bubbleTea_desc": "Tea, milk, tapioca, ice",
+
+  "fruitTea": "Fruit Tea",
+  "fruitTea_desc": "Tea, citrus fruits, apple, spices",
+
+  "cappuccino": "Cappuccino",
+  "cappuccino_desc": "Espresso, milk, foam",
+
+  "tiramisu": "Tiramisu",
+  "tiramisu_desc": "Mascarpone, coffee, biscuit, cocoa",
+
+  "cheesecake": "Cheesecake",
+  "cheesecake_desc": "Cream cheese, cream, biscuit crust, vanilla",
+
+  "carbonara": "Carbonara",
+  "carbonara_desc": "Spaghetti, bacon, cream, parmesan",
+
+  "bolognese": "Bolognese",
+  "bolognese_desc": "Spaghetti, beef, tomato sauce, spices"
+}

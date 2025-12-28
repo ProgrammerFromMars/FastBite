@@ -1,0 +1,68 @@
+{
+  "orders": "Buyurtmalar",
+  "stats": "Statistika",
+  "liveHack": "LiveHack menyu",
+  "logout": "Chiqish",
+  "assignEmployee": "Xodimni biriktirish",
+  "chooseEmployee": "Xodimni tanlang",
+  "assign": "Biriktirish",
+  "cancel": "Bekor qilish",
+  "newOrders": "🆕 Yangi",
+  "inProgress": "🚧 Jarayonda",
+  "done": "✅ Tayyor",
+  "yourStats": "📊 Sizning statistika",
+  "status": "Holat",
+  "orderCount": "Buyurtmalar soni",
+  "orderSum": "Buyurtmalar summasi",
+  "tenPercent": "Summaning 10%",
+  "loading": "Ma’lumot yuklanmoqda...",
+
+  "pizza": "Pitsa",
+  "burger": "Burger",
+  "salad": "Salatlar",
+  "drinks": "Ichimliklar",
+  "desserts": "Shirinliklar",
+  "pasta": "Pasta",
+
+  "pepperoni": "Pepperoni",
+  "pepperoni_desc": "Pishloq, pepperoni kolbasa, pomidor sousi, oregano",
+
+  "margarita": "Margarita",
+  "margarita_desc": "Mozzarella pishlog‘i, pomidorlar, reyhan, pomidor sousi",
+
+  "italiano": "Italiano",
+  "italiano_desc": "Vetчина, qo‘ziqorinlar, pishloq va italyan ziravorlari",
+
+  "cheeseburger": "Chizburger",
+  "cheeseburger_desc": "Bulka, kotlet, pishloq, pomidor va sous",
+
+  "doubleBurger": "Ikki qavatli burger",
+  "doubleBurger_desc": "Bulka, 2 kotlet, cheddar pishlog‘i, piyoz, BBQ sousi",
+
+  "caesar": "Sezar salati",
+  "caesar_desc": "Tovuq, romain salati, suxariklar, Sezar sousi",
+
+  "greek": "Gretsiya salati",
+  "greek_desc": "Pomidor, bodring, zaytunlar, feta pishlog‘i",
+
+  "bubbleTea": "Bubble Tea",
+  "bubbleTea_desc": "Choy, sut, tapioka, muz",
+
+  "fruitTea": "Mevali choy",
+  "fruitTea_desc": "Choy, tsitrus, olma va ziravorlar",
+
+  "cappuccino": "Kapuchino",
+  "cappuccino_desc": "Espresso, sut, ko‘pik",
+
+  "tiramisu": "Tiramisu",
+  "tiramisu_desc": "Maskarpone, qahva, biskvit va kakao",
+
+  "cheesecake": "Chizkeyk",
+  "cheesecake_desc": "Pishloq, qaymoq, pechenye, vanil",
+
+  "carbonara": "Carbonara",
+  "carbonara_desc": "Spagetti, bekon, qaymoq, parmezan",
+
+  "bolognese": "Bolognese",
+  "bolognese_desc": "Spagetti, mol go‘shti, pomidor sos, ziravorlar"
+}

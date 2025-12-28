@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1762167106067,
+    "firstName": "Doniyor",
+    "lastName": "Ashurov",
+    "middleName": "a",
+    "birthDate": "2000-05-15",
+    "address": "Tashkent",
+    "photo": "",
+    "position": "Повар",
+    "branch": "Горький",
+    "login": "Doniyor1234",
+    "password": "1234"
+  },
+  {
+    "id": 1762167648129,
+    "firstName": "Sobirjon",
+    "lastName": "Radjabov",
+    "middleName": "фы",
+    "birthDate": "2000-04-12",
+    "address": "Tashkent",
+    "photo": "",
+    "position": "Повар",
+    "branch": "Горький",
+    "login": "Sobirjon1234",
+    "password": "1234"
+  },
+  {
+    "id": 1762173531816,
+    "firstName": "Muhammadiso",
+    "lastName": "Abdug'aniyev",
+    "middleName": "addf",
+    "birthDate": "2011-08-20",
+    "address": "Tashkent",
+    "photo": "",
+    "position": "Menager",
+    "branch": "Gorkiy",
+    "login": "MuhammadIso1234",
+    "password": "1234"
+  },
+  {
+    "id": 1762175932866,
+    "firstName": "Muhammadyusuf",
+    "lastName": "Gulmirzayev",
+    "middleName": "йцуквпа",
+    "birthDate": "2012-11-03",
+    "address": "Tashkent",
+    "photo": "",
+    "position": "Повар",
+    "branch": "Gorkiy",
+    "login": "Muhammadyusuf1234",
+    "password": "1234"
+  }
+]

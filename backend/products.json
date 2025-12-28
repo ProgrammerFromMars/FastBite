@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1761379702781,
+    "name": "Хот-док",
+    "category": "Хот-дог",
+    "price": 12000,
+    "description": "Сосиски из говядины ",
+    "imageUrl": "https://lefood.menu/wp-content/uploads/w_images/2021/10/recept-11478-1240x825.jpg"
+  },
+  {
+    "id": 1761569187771,
+    "name": "Маргарита",
+    "category": "Пицца",
+    "price": 45000,
+    "description": "Колбаса",
+    "imageUrl": "https://km-doma.ru/assets/thumbnails/803x600/a60b9d6bb60eea148d4167b2e78104f7.jpg"
+  },
+  {
+    "id": 1761724917038,
+    "name": "Лаваш мясной",
+    "category": "Лаваш",
+    "price": 25000,
+    "description": "Мясо",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYN6S1j8_V6-CXoV_dWbh8pUxVyGPFt2O3iQ&s"
+  },
+  {
+    "id": 1761725856256,
+    "name": "Хот-док куриный ",
+    "category": "Хот-дог",
+    "price": 15000,
+    "description": "Курица",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsKr2s7FHewWFaVQr9UXYe3I3us069MR0KrA&s"
+  },
+  {
+    "id": 1761741412805,
+    "name": "Burger",
+    "category": "Бургер",
+    "price": 26000,
+    "description": "Мясо",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5y1uIZpHf71jWpiNdZ5NAHV6rzKvsNeno9A&s"
+  },
+  {
+    "id": 1761802977320,
+    "name": "Лаваш",
+    "category": "Лаваш",
+    "price": 25000,
+    "description": "Лаваш",
+    "imageUrl": "https://imageproxy.wolt.com/menu/menu-images/64fb03e8266572789d9bed9b/11d2ead4-7ff1-11ee-a9f5-ae1f41023bc3_______________.jpg"
+  },
+  {
+    "id": 1762090752352,
+    "name": "afsdf",
+    "category": "Бургер",
+    "price": 15000,
+    "description": "df",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTT6qlLzTjai2LmlZAhek4Tg4-q6qhlfn5EA&s"
+  },
+  {
+    "id": 1762173697866,
+    "name": "Pizza Italian",
+    "category": "Пицца",
+    "price": 50000,
+    "description": "Колбаса, грибы, кетчуп",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT8vPZsW44eweTGqjiVdHJPxK5JqOgasiQ1A&s"
+  }
+]

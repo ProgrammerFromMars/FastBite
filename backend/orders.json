@@ -1,0 +1,583 @@
+[
+  {
+    "id": 1762259394626,
+    "items": [
+      {
+        "name": "Лаваш мясной",
+        "price": 25000,
+        "quantity": 2
+      }
+    ],
+    "total": 50000,
+    "status": "done",
+    "createdAt": "2025-11-04T12:29:54.626Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-11-14T13:09:13.724Z"
+  },
+  {
+    "id": 1762855260486,
+    "items": [
+      {
+        "name": "Хот-док куриный ",
+        "price": 15000,
+        "quantity": 1
+      }
+    ],
+    "total": 15000,
+    "status": "done",
+    "createdAt": "2025-11-11T10:01:00.486Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-11-11T10:33:09.216Z"
+  },
+  {
+    "id": 1762855577046,
+    "items": [
+      {
+        "name": "Хот-док куриный ",
+        "price": 15000,
+        "quantity": 1
+      },
+      {
+        "name": "Лаваш мясной",
+        "price": 25000,
+        "quantity": 1
+      },
+      {
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 1
+      },
+      {
+        "name": "Хот-док",
+        "price": 12000,
+        "quantity": 1
+      }
+    ],
+    "total": 97000,
+    "status": "new",
+    "createdAt": "2025-11-11T10:06:17.046Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-12-23T09:22:59.778Z"
+  },
+  {
+    "id": 1762952861478,
+    "items": [
+      {
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 1
+      }
+    ],
+    "total": 45000,
+    "status": "done",
+    "createdAt": "2025-11-12T13:07:41.478Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-11-14T06:08:12.894Z"
+  },
+  {
+    "id": 1763100441861,
+    "items": [
+      {
+        "name": "Burger",
+        "price": 26000,
+        "quantity": 100
+      }
+    ],
+    "total": 2600000,
+    "status": "inProgress",
+    "createdAt": "2025-11-14T06:07:21.861Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-12-23T09:23:03.821Z"
+  },
+  {
+    "id": 1763100598394,
+    "items": [
+      {
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 10
+      }
+    ],
+    "total": 450000,
+    "status": "inProgress",
+    "createdAt": "2025-11-14T06:09:58.394Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-12-23T09:23:02.126Z"
+  },
+  {
+    "id": 1766407899581,
+    "items": [
+      {
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 1
+      }
+    ],
+    "total": 45000,
+    "status": "done",
+    "createdAt": "2025-12-22T12:51:39.581Z",
+    "updatedAt": "2025-12-23T04:41:09.770Z"
+  },
+  {
+    "id": 1766408501069,
+    "items": [
+      {
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 1
+      }
+    ],
+    "total": 45000,
+    "status": "inProgress",
+    "createdAt": "2025-12-22T13:01:41.069Z",
+    "updatedAt": "2025-12-23T09:23:15.390Z"
+  },
+  {
+    "id": 1766408882931,
+    "items": [
+      {
+        "id": 1761379702781,
+        "name": "Хот-док",
+        "price": 12000,
+        "quantity": 1
+      },
+      {
+        "id": 1761741412805,
+        "name": "Burger",
+        "price": 26000,
+        "quantity": 1
+      }
+    ],
+    "total": 38000,
+    "status": "inProgress",
+    "createdAt": "2025-12-22T13:08:02.931Z",
+    "updatedAt": "2025-12-23T09:23:05.546Z"
+  },
+  {
+    "id": 1766409117035,
+    "items": [
+      {
+        "id": 1762090752352,
+        "name": "afsdf",
+        "price": 15000,
+        "quantity": 3
+      },
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 2
+      }
+    ],
+    "total": 145000,
+    "status": "done",
+    "createdAt": "2025-12-22T13:11:57.035Z",
+    "updatedAt": "2025-12-23T04:41:22.133Z"
+  },
+  {
+    "id": 1766409359791,
+    "items": [
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 1
+      }
+    ],
+    "total": 50000,
+    "status": "inProgress",
+    "createdAt": "2025-12-22T13:15:59.791Z",
+    "updatedAt": "2025-12-23T09:23:07.183Z"
+  },
+  {
+    "id": 1766462617784,
+    "items": [
+      {
+        "id": 1761741412805,
+        "name": "Burger",
+        "price": 26000,
+        "quantity": 1
+      },
+      {
+        "id": 1762090752352,
+        "name": "afsdf",
+        "price": 15000,
+        "quantity": 1
+      }
+    ],
+    "total": 41000,
+    "status": "inProgress",
+    "createdAt": "2025-12-23T04:03:37.784Z",
+    "updatedAt": "2025-12-23T09:23:13.790Z"
+  },
+  {
+    "id": 1766463417627,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "ташкент",
+    "location": null,
+    "items": [
+      {
+        "id": 1762090752352,
+        "name": "afsdf",
+        "price": 15000,
+        "quantity": 1
+      },
+      {
+        "id": 1761724917038,
+        "name": "Лаваш мясной",
+        "price": 25000,
+        "quantity": 1
+      },
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 1
+      },
+      {
+        "id": 1761569187771,
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 1
+      },
+      {
+        "id": 1761725856256,
+        "name": "Хот-док куриный ",
+        "price": 15000,
+        "quantity": 2
+      },
+      {
+        "id": 1761379702781,
+        "name": "Хот-док",
+        "price": 12000,
+        "quantity": 1
+      }
+    ],
+    "total": 177000,
+    "status": "new",
+    "createdAt": "2025-12-23T04:16:57.627Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-12-23T09:22:55.478Z"
+  },
+  {
+    "id": 1766463644283,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "ташкент",
+    "location": null,
+    "items": [
+      {
+        "id": 1762090752352,
+        "name": "afsdf",
+        "price": 15000,
+        "quantity": 1
+      },
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 2
+      },
+      {
+        "id": 1761569187771,
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 1
+      }
+    ],
+    "total": 160000,
+    "status": "new",
+    "createdAt": "2025-12-23T04:20:44.283Z",
+    "updatedAt": "2025-12-23T09:22:50.513Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov"
+  },
+  {
+    "id": 1766463903454,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "ташкент",
+    "location": null,
+    "items": [
+      {
+        "id": 1762090752352,
+        "name": "afsdf",
+        "price": 15000,
+        "quantity": 1
+      },
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 2
+      },
+      {
+        "id": 1761569187771,
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 1
+      }
+    ],
+    "total": 160000,
+    "status": "new",
+    "createdAt": "2025-12-23T04:25:03.454Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-12-23T09:22:52.248Z"
+  },
+  {
+    "id": 1766464013271,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "ташкент",
+    "location": null,
+    "items": [
+      {
+        "id": 1761725856256,
+        "name": "Хот-док куриный ",
+        "price": 15000,
+        "quantity": 5
+      }
+    ],
+    "total": 75000,
+    "status": "done",
+    "createdAt": "2025-12-23T04:26:53.271Z",
+    "updatedAt": "2025-12-23T09:24:44.461Z"
+  },
+  {
+    "id": 1766464805337,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "тату лицей",
+    "location": null,
+    "items": [
+      {
+        "id": 1761741412805,
+        "name": "Burger",
+        "price": 26000,
+        "quantity": 1
+      }
+    ],
+    "total": 26000,
+    "status": "new",
+    "createdAt": "2025-12-23T04:40:05.337Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-12-23T09:22:48.609Z"
+  },
+  {
+    "id": 1766480247353,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "Tashkent",
+    "location": null,
+    "items": [
+      {
+        "id": 1761802977320,
+        "name": "Лаваш",
+        "price": 25000,
+        "quantity": 2
+      }
+    ],
+    "total": 50000,
+    "status": "done",
+    "createdAt": "2025-12-23T08:57:27.353Z",
+    "updatedAt": "2025-12-23T09:45:37.446Z",
+    "assignedUserId": 1762167648129,
+    "assignedUserName": "Sobirjon Radjabov"
+  },
+  {
+    "id": 1766480479894,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "yashnobod",
+    "location": null,
+    "items": [
+      {
+        "id": 1762090752352,
+        "name": "afsdf",
+        "price": 15000,
+        "quantity": 2
+      }
+    ],
+    "total": 30000,
+    "status": "inProgress",
+    "createdAt": "2025-12-23T09:01:19.894Z",
+    "assignedUserId": 1762173531816,
+    "assignedUserName": "Muhammadiso Abdug'aniyev",
+    "updatedAt": "2025-12-23T09:21:34.260Z"
+  },
+  {
+    "id": 1766481644894,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "tashkent",
+    "location": null,
+    "items": [
+      {
+        "id": 1762090752352,
+        "name": "afsdf",
+        "price": 15000,
+        "quantity": 2
+      },
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 1
+      }
+    ],
+    "total": 80000,
+    "status": "inProgress",
+    "createdAt": "2025-12-23T09:20:44.894Z",
+    "updatedAt": "2025-12-23T09:21:39.788Z"
+  },
+  {
+    "id": 1766482116320,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "gorkiy soul 4 etaj",
+    "location": null,
+    "items": [
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 2
+      },
+      {
+        "id": 1761802977320,
+        "name": "Лаваш",
+        "price": 25000,
+        "quantity": 1
+      }
+    ],
+    "total": 125000,
+    "status": "done",
+    "createdAt": "2025-12-23T09:28:36.320Z",
+    "updatedAt": "2025-12-23T09:29:22.218Z"
+  },
+  {
+    "id": 1766482275639,
+    "chatId": null,
+    "customerName": "Клиент ТГ",
+    "phone": "Не указан",
+    "address": "Самовывоз/Геолокация",
+    "location": null,
+    "items": [
+      {
+        "name": "Лаваш",
+        "price": 25000,
+        "quantity": 4
+      }
+    ],
+    "total": 100000,
+    "status": "done",
+    "createdAt": "2025-12-23T09:31:15.639Z",
+    "updatedAt": "2025-12-23T09:45:34.234Z"
+  },
+  {
+    "id": 1766482983085,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "ташкент",
+    "location": null,
+    "items": [
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 1
+      }
+    ],
+    "total": 50000,
+    "status": "inProgress",
+    "createdAt": "2025-12-23T09:43:03.085Z",
+    "updatedAt": "2025-12-23T09:43:12.516Z"
+  },
+  {
+    "id": 1766483146227,
+    "chatId": null,
+    "customerName": "Клиент ТГ",
+    "phone": "Не указан",
+    "address": "Самовывоз/Геолокация",
+    "location": null,
+    "items": [
+      {
+        "name": "Лаваш мясной",
+        "price": 25000,
+        "quantity": 1
+      }
+    ],
+    "total": 25000,
+    "status": "new",
+    "createdAt": "2025-12-23T09:45:46.227Z"
+  },
+  {
+    "id": 1766580600705,
+    "chatId": 5981559628,
+    "customerName": "Клиент ТГ",
+    "phone": "+998881452026",
+    "address": "Tashkent",
+    "location": null,
+    "items": [
+      {
+        "id": 1762173697866,
+        "name": "Pizza Italian",
+        "price": 50000,
+        "quantity": 2
+      },
+      {
+        "id": 1761741412805,
+        "name": "Burger",
+        "price": 26000,
+        "quantity": 3
+      }
+    ],
+    "total": 178000,
+    "status": "done",
+    "createdAt": "2025-12-24T12:50:00.706Z",
+    "assignedUserId": 1762175932866,
+    "assignedUserName": "Muhammadyusuf Gulmirzayev",
+    "updatedAt": "2025-12-24T12:55:25.196Z"
+  },
+  {
+    "id": 1766580659311,
+    "chatId": null,
+    "customerName": "Клиент ТГ",
+    "phone": "Не указан",
+    "address": "Самовывоз/Геолокация",
+    "location": null,
+    "items": [
+      {
+        "name": "Маргарита",
+        "price": 45000,
+        "quantity": 2
+      }
+    ],
+    "total": 90000,
+    "status": "done",
+    "createdAt": "2025-12-24T12:50:59.311Z",
+    "assignedUserId": 1762167106067,
+    "assignedUserName": "Doniyor Ashurov",
+    "updatedAt": "2025-12-24T12:55:21.979Z"
+  }
+]
